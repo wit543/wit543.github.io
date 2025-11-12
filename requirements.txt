@@ -1,0 +1,8 @@
+# Requirements for YouTube Myanmar Dataset Tools
+
+# Main dependency - YouTube downloader
+yt-dlp>=2024.3.10
+
+# Optional but recommended
+# For better video processing
+ffmpeg-python>=0.2.0
